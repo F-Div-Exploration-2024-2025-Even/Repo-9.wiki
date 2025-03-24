@@ -1,7 +1,6 @@
 # List of all identified functions:
 
-C:\Users\Lenovo\OneDrive\Pictures\Screenshots\Screenshot 2025-03-24 090328.png
-
+(https://github.com/user-attachments/assets/e989b6fb-7911-4cc4-ba9c-73ef9084cb33)
 
 
 
@@ -12,8 +11,7 @@ C:\Users\Lenovo\OneDrive\Pictures\Screenshots\Screenshot 2025-03-24 090328.png
 
 # Function clustering:
 
-[WhatsApp Image 2025-03-24 at 09 08 14_90b4c744](https://github.com/user-attachments/assets/83f0f51f-4b7a-4059-b71f-6699be5cece2)
-
+[Uploading WhatsApp Image 2025-03-24 at 09.08.14_84e55a5a.jpg…]()
 
 
 
@@ -30,7 +28,7 @@ C:\Users\Lenovo\OneDrive\Pictures\Screenshots\Screenshot 2025-03-24 090328.png
 
 
 # Establishing means -  Morphological chart
-C:\Users\Lenovo\OneDrive\Pictures\Screenshots\Screenshot 2025-03-24 123553.png
+[Uploading Screenshot 2025-03-24 123553.png…]()
 
 
 
